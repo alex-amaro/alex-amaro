@@ -9,7 +9,7 @@ I enjoy working across multiple layers of system abstraction, particularly in em
 - Robotics & Autonomy
 - Embedded Systems & Firmware
 - Circuit & PCB Design
-- Repair & Reverse Engineering (UCI Repair Cafe)
+- Repair & Reverse Engineering 
 - Systems Architecture & Integration
 - Physics
 
@@ -20,7 +20,7 @@ And *everything* is a system ;]
 ## some tech I enjoy working with
 - Languages: C/C++, C#, Python
 - Embedded: Microcontrollers (STM32)
-- Hardware: KiCad, Bench Equipment
+- Hardware: KiCad, Multi n' Oscilloscope
 - Simulation: Unity
 - Development: Git, Linux
 
