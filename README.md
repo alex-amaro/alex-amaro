@@ -20,7 +20,7 @@ And *everything* is a system ;]
 ## some tech I enjoy working with
 - Languages: C/C++, C#, Python
 - Embedded: Microcontrollers (STM32)
-- Hardware: KiCad, Multi n' Oscilloscope
+- Hardware: KiCad, Trusty DMM & Oscilloscope
 - Simulation: Unity
 - Development: Git, Linux
 
