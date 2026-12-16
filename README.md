@@ -2,7 +2,7 @@
 
 I’m a Computer Engineering student at the University of California, Irvine.
 
-I enjoy working across multiple layers of system abstraction, particularly in embedded systems, spanning low-level firmware and PCB design to high-level systems architecture and integration. My work spans aerospace, robotics, and simulation, with an interest in building technologies that bridge computation and the physical world.
+My work spans aerospace, robotics, and scientific software, with an interest in building technologies that bridge computation and the physical world. I enjoy thinking across multiple layers of abstraction, from low-level hardware and software development to higher-level systems architecture, simulation, integration, and testing. 
 
 ## interests
 - Space Systems 
@@ -20,7 +20,7 @@ And *everything* is a system ;]
 ## some tech I enjoy working with
 - Languages: C/C++, C#, Python
 - Embedded: Microcontrollers (STM32)
-- Hardware: KiCad, Trusty DMM & Oscilloscope
+- Hardware: KiCad, Beloved DMM & Oscilloscope
 - Simulation: Unity
 - Development: Git, Linux
 
