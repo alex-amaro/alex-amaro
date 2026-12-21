@@ -2,7 +2,11 @@
 
 I’m a Computer Engineering student at the University of California, Irvine.
 
-My work spans aerospace, robotics, and scientific software, with an interest in building technologies that bridge computation and the physical world. I enjoy thinking across multiple layers of abstraction, from low-level hardware and software development to higher-level systems architecture, simulation, integration, and testing. 
+I like computers. I like physics. So I do both <br>
+
+From PCBs to firmware to the systems they bring to life. <br>
+For work: aerospace, robotics, and the occasional side quest. <br>
+For funsies: I pry things apart and try to learn how they work.
 
 ## interests
 - Space Systems 
@@ -10,7 +14,7 @@ My work spans aerospace, robotics, and scientific software, with an interest in 
 - Embedded Systems & Firmware
 - Circuit & PCB Design
 - Repair & Reverse Engineering 
-- Systems Architecture & Integration
+- Systems Architecture 
 - Physics
 
 If it's a system of any kind, chances are I'm interested in how it works.
@@ -18,16 +22,13 @@ If it's a system of any kind, chances are I'm interested in how it works.
 And *everything* is a system ;]
 
 ## some tech I enjoy working with
-- Languages: C/C++, C#, Python
-- Embedded: Microcontrollers (STM32)
-- Hardware: KiCad, Beloved DMM & Oscilloscope
-- Simulation: Unity
-- Development: Git, Linux
+- C/C++, C#, Python
+- KiCad, Vivado, Unity
+- STM32, Raspberry Pi, E-waste Bin
+- Beloved DMM & Oscilloscope
 
-I love C.
-
-> "C has the power of assembly language and the convenience of... assembly language"
-> -Dennis Ritchie (according to legend :P)
+> "C has the power of assembly language and the convenience of... assembly language" <br>
+> -Dennis Ritchie (so the legend goes :p)
 
 ## what I’ve been up to lately
 - Ground testing and data acquisition systems for a methalox rocket engine at the [UCI Rocket Project Liquids](https://www.rocket.eng.uci.edu/liquids/)
