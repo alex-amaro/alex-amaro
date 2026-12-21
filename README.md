@@ -4,7 +4,7 @@ I’m a Computer Engineering student at the University of California, Irvine.
 
 I like computers. I like physics. So I do both <br>
 
-From PCBs to firmware to the systems they bring to life. <br>
+From circuits to software to the systems they bring to life. <br>
 For work: aerospace, robotics, and the occasional side quest. <br>
 For funsies: I pry things apart and try to learn how they work.
 
