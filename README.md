@@ -4,15 +4,15 @@ I’m a Computer Engineering student at the University of California, Irvine.
 
 I like computers. I like physics. So I do both <br>
 
-From circuits to software to the systems they bring to life. <br>
+From circuits to code to the systems they bring to life. <br>
 For work: aerospace, robotics, and the occasional side quest. <br>
 For funsies: I pry things apart and try to learn how they work.
 
 ## interests atm
-- Embedded Systems & Firmware
+- Firmware & Systems Programming
 - Circuit & PCB Design
-- Physics
-- Repair & Reverse Engineering 
+- Repair & Reverse Engineering
+- Embedded Systems
 - Space Systems 
 - Robotics & Autonomy
 - Systems Architecture 
