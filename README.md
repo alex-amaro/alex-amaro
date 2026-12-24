@@ -15,7 +15,6 @@ For funsies: I pry things apart and try to learn how they work.
 - Space Systems 
 - Robotics & Autonomy
 - Systems Architecture
-- Modeling & Simulation
 - Repair & Reverse Engineering
 
 If it's a system of any kind, chances are I'm interested in how it works.
