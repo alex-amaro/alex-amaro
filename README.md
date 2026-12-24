@@ -12,8 +12,7 @@ For funsies: I pry things apart and try to learn how they work.
 - Firmware & Systems Programming
 - Circuit & PCB Design
 - Embedded Systems
-- Space Systems 
-- Robotics & Autonomy
+- Modeling & Simulation
 - Systems Architecture
 - Repair & Reverse Engineering
 
