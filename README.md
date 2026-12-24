@@ -8,13 +8,14 @@ From circuits to code to the systems they bring to life. <br>
 For work: aerospace, robotics, and the occasional side quest. <br>
 For funsies: I pry things apart and try to learn how they work.
 
-## interests atm
+## some interests atm
 - Firmware & Systems Programming
 - Circuit & PCB Design
 - Embedded Systems
 - Space Systems 
 - Robotics & Autonomy
-- Systems Architecture 
+- Systems Architecture
+- Modeling & Simulation
 - Repair & Reverse Engineering
 
 If it's a system of any kind, chances are I'm interested in how it works.
